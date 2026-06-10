@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Tickets | The Aquapark Aligarh</title>
+
+    <link rel="stylesheet" href="booking.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            The Aquapark
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="attraction.html">Attractions</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="active">Book Now</a>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="booking-hero">
+
+        <div class="booking-content">
+
+            <h1>Book Your Adventure</h1>
+
+            <p>
+                Reserve your tickets online and get ready for a day full of
+                excitement, water rides, family fun and unforgettable memories.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Booking Form -->
+
+    <section class="booking-section">
+
+        <div class="booking-container">
+
+            <div class="booking-form-box">
+
+                <h2>Ticket Reservation Form</h2>
+
+                <form action="thankyou.html" method="post">
+
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input
+                            type="text"
+                            name="full_name"
+                            placeholder="Enter your full name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input
+                            type="tel"
+                            name="phone"
+                            placeholder="Enter phone number"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Enter email address">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Visit Date</label>
+                        <input
+                            type="date"
+                            name="visit_date"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Number of Adults</label>
+                        <input
+                            type="number"
+                            name="adults"
+                            min="1"
+                            value="1"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Number of Kids</label>
+                        <input
+                            type="number"
+                            name="kids"
+                            min="0"
+                            value="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Select Package</label>
+
+                        <select name="package" required>
+
+                            <option value="">
+                                Choose Package
+                            </option>
+
+                            <option value="regular">
+                                Regular Entry
+                            </option>
+
+                            <option value="family">
+                                Family Package
+                            </option>
+
+                            <option value="group">
+                                Group Booking
+                            </option>
+
+                            <option value="school">
+                                School Trip
+                            </option>
+
+                            <option value="corporate">
+                                Corporate Event
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label>Special Request</label>
+
+                        <textarea
+                            name="message"
+                            rows="5"
+                            placeholder="Any special requirements?">
+                        </textarea>
+
+                    </div>
+
+                    <button type="submit" class="book-btn">
+                        Confirm Booking
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- Side Info -->
+
+            <div class="booking-info">
+
+                <h2>Why Book Online?</h2>
+
+                <ul>
+
+                    <li>✔ Quick Reservation Process</li>
+
+                    <li>✔ Avoid Long Ticket Queues</li>
+
+                    <li>✔ Special Group Booking Options</li>
+
+                    <li>✔ Family Friendly Packages</li>
+
+                    <li>✔ Instant Confirmation</li>
+
+                    <li>✔ Secure Booking Experience</li>
+
+                </ul>
+
+                <div class="help-box">
+
+                    <h3>Need Help?</h3>
+
+                    <p>
+                        Contact our support team for ticket booking,
+                        group reservations and event planning.
+                    </p>
+
+                    <a href="contact.html">
+                        Contact Support
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="booking-faq">
+
+        <h2>Booking FAQs</h2>
+
+        <details>
+            <summary>Can I book tickets in advance?</summary>
+            <p>Yes, advance booking is available.</p>
+        </details>
+
+        <details>
+            <summary>Can I modify my booking later?</summary>
+            <p>Please contact support for booking changes.</p>
+        </details>
+
+        <details>
+            <summary>Are group discounts available?</summary>
+            <p>Yes, special rates are available for groups.</p>
+        </details>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>The Aquapark Aligarh</h3>
+
+        <p>
+            Fun • Adventure • Family • Memories
+        </p>
+
+        <p>
+            © 2026 The Aquapark Aligarh
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

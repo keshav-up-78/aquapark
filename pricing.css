@@ -1,0 +1,360 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f7fcff;
+    color:#333;
+    line-height:1.6;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#00a8ff;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin-left:25px;
+    font-weight:600;
+    position:relative;
+    padding:8px 10px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00a8ff;
+}
+
+nav a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-4px;
+    width:0;
+    height:3px;
+    background:#00a8ff;
+    transition:.3s;
+    border-radius:10px;
+}
+
+nav a:hover::after{
+    width:100%;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.pricing-hero{
+    height:70vh;
+    background:url("ad2.jpeg") center center/cover;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.pricing-overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.pricing-content{
+    position:relative;
+    z-index:2;
+    max-width:850px;
+    padding:20px;
+}
+
+.pricing-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+    text-shadow:0 4px 12px rgba(0,0,0,.4);
+}
+
+.pricing-content p{
+    font-size:18px;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+section{
+    padding:90px 8%;
+}
+
+section h2{
+    text-align:center;
+    color:#00a8ff;
+    margin-bottom:45px;
+    font-size:40px;
+}
+
+/* =========================
+   PRICING CARDS
+========================= */
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.price-card{
+    background:#fff;
+    border-radius:25px;
+    padding:40px 30px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+    position:relative;
+}
+
+.price-card:hover{
+    transform:translateY(-12px);
+}
+
+.price-card h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:50px;
+    font-weight:700;
+    color:#00a8ff;
+    margin-bottom:20px;
+}
+
+.price-card ul{
+    list-style:none;
+}
+
+.price-card ul li{
+    margin:12px 0;
+}
+
+.price-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#00a8ff;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.price-btn:hover{
+    transform:scale(1.05);
+}
+
+/* FEATURED CARD */
+
+.featured{
+    border:3px solid #00a8ff;
+    transform:scale(1.04);
+}
+
+.badge{
+    position:absolute;
+    top:-15px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#00a8ff;
+    color:white;
+    padding:8px 18px;
+    border-radius:25px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* =========================
+   GROUP PACKAGES
+========================= */
+
+.group-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.group-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.group-card:hover{
+    transform:translateY(-8px);
+}
+
+.group-card h3{
+    color:#00a8ff;
+    margin-bottom:12px;
+}
+
+/* =========================
+   BOOKING FORM
+========================= */
+
+.booking-form{
+    max-width:750px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea{
+    width:100%;
+    padding:16px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:15px;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus{
+    outline:none;
+    border-color:#00a8ff;
+}
+
+.booking-form button{
+    background:#00a8ff;
+    color:white;
+    border:none;
+    padding:16px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.booking-form button:hover{
+    transform:translateY(-3px);
+}
+
+/* =========================
+   FAQ
+========================= */
+
+details{
+    max-width:850px;
+    margin:15px auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+summary{
+    cursor:pointer;
+    font-weight:600;
+    color:#00a8ff;
+}
+
+/* =========================
+   CTA SECTION
+========================= */
+
+.pricing-cta{
+    text-align:center;
+    background:#eefaff;
+}
+
+.cta-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    background:#00a8ff;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#052847;
+    color:white;
+    text-align:center;
+    padding:45px 20px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    nav{
+        margin-top:12px;
+    }
+
+    .pricing-content h1{
+        font-size:40px;
+    }
+
+    section h2{
+        font-size:30px;
+    }
+
+    .featured{
+        transform:none;
+    }
+
+}
